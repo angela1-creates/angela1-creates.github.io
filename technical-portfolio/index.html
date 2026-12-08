@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected technical projects by Angela in human–computer interaction, interactive learning, and privacy-conscious design.">
+  <title>Technical Portfolio | Angela</title>
+  <style>
+    :root { color-scheme: light; background: #f8f6f0; color: #242722; font: 100%/1.6 system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .wrap { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
+    nav, footer { padding-block: 1rem; }
+    nav a, footer a { display: inline-block; padding-block: .35rem; }
+    header { border-block: 1px solid #d8d9ce; padding-block: clamp(2.5rem, 7vw, 5rem); background: #eef0e7; }
+    h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.08; margin: 0; }
+    h1 { font-size: clamp(2.6rem, 8vw, 5.5rem); letter-spacing: -.045em; }
+    h2 { font-size: clamp(1.9rem, 4vw, 2.9rem); }
+    h3 { font-size: 1.7rem; }
+    p { margin: .75rem 0 0; }
+    a { color: #284d40; text-underline-offset: .2em; }
+    a:hover { color: #111f1a; }
+    a:focus-visible { outline: 2px solid #284d40; outline-offset: 4px; }
+    .label { color: #4b584d; font-size: .8rem; font-weight: 650; letter-spacing: .06em; }
+    .intro { max-width: 39rem; font-size: 1.12rem; }
+    main { padding-block: clamp(2rem, 5vw, 4rem); }
+    .featured { border: 1px solid #d8d9ce; border-radius: 1.1rem; overflow: hidden; background: #fffefa; }
+    figure { margin: 0; background: #09121e; color: #f8f6f0; }
+    img { display: block; width: 100%; height: auto; }
+    figure img { max-width: 42rem; margin-inline: auto; }
+    figcaption { padding: .55rem 1rem; font-size: .85rem; }
+    .details { padding: clamp(1.15rem, 4vw, 2.5rem); }
+    .details > .label, .secondary .label { margin: 0 0 .4rem; }
+    dl { margin: 1.25rem 0 0; }
+    dt { margin-top: .9rem; font-weight: 650; }
+    dd { margin: .2rem 0 0; }
+    .links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-top: 1.1rem; }
+    .links a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+    .secondary { margin-top: 2.75rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; margin-top: 1rem; }
+    .grid article { padding: 1.4rem; border: 1px solid #d8d9ce; border-radius: .9rem; background: #fffefa; }
+    .thumbnail { aspect-ratio: 5 / 2; object-fit: cover; border-radius: .45rem; margin-bottom: 1rem; }
+    .interface-shot { aspect-ratio: 5 / 3; object-fit: contain; background: #f1efe8; border-radius: .45rem; margin-bottom: .5rem; }
+    .image-link { display: block; }
+    .research-figure { display: block; width: min(100%, 28rem); margin-top: .75rem; }
+    .research-figure img { border-radius: .45rem; }
+    .research-list { padding: 0; margin: 1rem 0 0; list-style: none; }
+    .research-list li { border-top: 1px solid #d8d9ce; padding-block: .9rem; }
+    .research-list p { margin-top: .25rem; }
+    footer { border-top: 1px solid #d8d9ce; }
+  </style>
+</head>
+<body>
+  <nav class="wrap" aria-label="Portfolio"><a href="../#projects">← Angela’s full portfolio</a></nav>
+  <header>
+    <div class="wrap">
+      <p class="label">Angela · <a href="https://youngarts.org/winners/">2027 YoungArts Award in Design</a></p>
+      <h1>Technical portfolio</h1>
+      <p class="intro">I build interactive tools for learning and communication. I’m interested in how interface choices affect what people notice and how they reason, and in how computational systems can recognize when their predictions are unreliable.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="featured" aria-labelledby="memquest">
+      <figure>
+        <img src="../projects/memquest/images/thumbnail.jpg" width="1448" height="1086" alt="A Boston Tea Party scan showing the matched event and a 3D historical character">
+        <figcaption>A matched Boston Tea Party source opens a 3D character interpretation in MemQuest.</figcaption>
+      </figure>
+      <div class="details">
+        <p class="label">Working prototype · Interactive learning · OCR · Three.js · WebXR</p>
+        <h2 id="memquest">MemQuest</h2>
+        <p>MemQuest grew out of <a href="../projects/historical-place-stories/">Historical Place Stories</a>, first a comic and then a choice-based story set at Senso-ji Temple. MemQuest carries that interest in place-based storytelling into a prototype where learners scan sources and investigate historical evidence.</p>
+        <dl>
+          <dt>Research motivation</dt>
+          <dd>When does interface guidance help learners connect historical evidence, and when does it get in the way of their own exploration?</dd>
+          <dt>My implementation</dt>
+          <dd>I designed the React scan and study flows. With AI assistance during implementation, I integrated Tesseract.js and MindAR for text and image recognition, connected event matches to character overlays, and integrated Three.js and WebXR for the Boston Harbor scene. I designed the learning model that links evidence, practice and device-local progress.</dd>
+          <dt>What I tested</dt>
+          <dd>Automated checks covered OCR text matching for four events, rejection of ambiguous or unrelated text, image-target routing, scan retries, and mouse and touch controls for ordering tasks. In browser tests using synthetic camera input, Tesseract matched a Boston Tea Party page and MindAR recognized two Boston Massacre covers. Recognition under varied lighting and camera and XR behavior across phones still need field testing.</dd>
+          <dt>Proposed learning study</dt>
+          <dd>I would compare guided and open exploration in the same interactive harbor using the same sources, task, and time limit. One group would receive prompts about where to look and what to compare. Both groups would write a causal explanation scored with the same evidence-use rubric. I would also compare which sources learners chose to inspect.</dd>
+        </dl>
+        <div class="links">
+          <a href="../projects/memquest/">MemQuest case study</a>
+          <a href="https://memquest.vercel.app/">Try MemQuest</a>
+          <a href="https://github.com/angela1-creates/MemQuest">MemQuest source</a>
+        </div>
+      </div>
+    </article>
+    <section class="secondary" aria-labelledby="other-work">
+      <h2 id="other-work">More technical projects</h2>
+      <div class="grid">
+        <article>
+          <a class="image-link" href="../assets/images/portfolio/route-lab.webp"><img class="interface-shot" src="../assets/images/portfolio/route-lab.webp" alt="Open full-size Route Lab screenshot showing the Feet First route and the Before and After controls" loading="lazy"></a>
+          <p class="label">Working prototype · HCI · Human factors · Social computing</p>
+          <h3>BETA-Climb</h3>
+          <p>How much guidance helps climbers develop their own route-reading skills? I built Route Lab to help climbers predict key moves, then compare their plan with what happened on the wall. I made detailed analysis optional and added quicker ways to log progress, share beta, form private crews, and find climbing partners. The working prototype and design iterations are documented. User testing is still needed to establish whether Route Lab improves route reading.</p>
+          <div class="links">
+            <a href="../projects/BETA.html">BETA case study</a>
+            <a href="https://beta-climb.vercel.app/">Try BETA</a>
+            <a href="https://github.com/angela1-creates/BETA">BETA source</a>
+          </div>
+        </article>
+        <article>
+          <img class="thumbnail" src="../assets/images/ghostmaid.jpg" alt="Ghost Maid game artwork" loading="lazy">
+          <p class="label">Working game · Unity · C# · Tangible interaction</p>
+          <h3>Ghost Maid</h3>
+          <p>My team designed a cooperative cleaning game around a physical board interface at Carnegie Mellon’s National High School Game Academy. I worked as producer and artist, contributed to game design, and later adapted the Unity input code for mouse and keyboard play in the browser.</p>
+          <div class="links">
+            <a href="../projects/ghost-maid/">Ghost Maid case study and video</a>
+            <a href="https://angela1-creates.github.io/GhostMaid/">Play Ghost Maid</a>
+            <a href="https://github.com/angela1-creates/GhostMaid">Ghost Maid source</a>
+          </div>
+        </article>
+        <article>
+          <a class="image-link" href="../assets/images/portfolio/seen-visit-brief.webp"><img class="interface-shot" src="../assets/images/portfolio/seen-visit-brief.webp" alt="Open a full-size SEEN visit brief with fictional answers about symptoms, daily-life impact, and appointment questions" loading="lazy"></a>
+          <p class="label">Working prototype · Health communication</p>
+          <h3>SEEN</h3>
+          <p>I designed a structured conversation flow that helps adolescents prepare to discuss period pain with a clinician. I chose fixed prompts and a user-controlled visit brief. The prototype keeps responses in the browser tab during the session.</p>
+          <div class="links">
+            <a href="../projects/seen/">Seen case study</a>
+            <a href="https://seen-period-pain.vercel.app/">Try Seen</a>
+            <a href="https://github.com/angela1-creates/seen-period-pain">Seen source</a>
+          </div>
+        </article>
+        <article>
+          <a class="image-link" href="../assets/images/portfolio/family-newspaper.webp"><img class="interface-shot" src="../assets/images/portfolio/family-newspaper.webp" alt="Open full-size Family Weekly screenshot showing the issue editor next to a fictional family's newspaper preview" loading="lazy"></a>
+          <p class="label">Working prototype · Accessibility and privacy</p>
+          <h3>Family Weekly</h3>
+          <p>I designed a print-first workflow for sharing family updates with older relatives. The prototype uses fictional examples to rehearse permission checks, caption editing, layout, and approval before printing an accessible newspaper.</p>
+          <div class="links">
+            <a href="../projects/familyweekly/">Family Weekly case study</a>
+            <a href="https://familyweekly.vercel.app/">Try Family Weekly</a>
+            <a href="https://github.com/angela1-creates/familyweekly">Family Weekly source</a>
+            <a href="../assets/images/portfolio/family-permission-review.webp">View permission review</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="secondary" aria-labelledby="computational-research">
+      <h2 id="computational-research">Research &amp; computational experiments</h2>
+      <p>I’m exploring when computational systems become unreliable and when they should abstain from a prediction.</p>
+      <ul class="research-list">
+        <li>
+          <h3>AI × Guzheng</h3>
+          <p class="label">Ongoing computational investigation · Audio ML</p>
+          <p>I compared lightweight linear classifiers using Mel, CQT, chroma, and fused features for eight techniques. I trained on 2,389 isolated samples and calibrated on 253 real recordings. On 257 held-out test samples, fusion reached 25.7% accuracy. At a confidence cutoff of 0.50, accuracy among retained predictions rose to 67.9%, with 10.9% coverage (28 of 257). The retained sample was small, and the pilot used isolated techniques rather than complete performances.</p>
+          <a class="research-figure" href="../assets/images/portfolio/ai-guzheng-benchmark.webp"><img src="../assets/images/portfolio/ai-guzheng-benchmark.webp" width="1000" height="475" alt="Open the AI × Guzheng chart comparing accuracy and coverage before and after abstention" loading="lazy"></a>
+          <p><a href="https://github.com/angela1-creates/angela1-creates.github.io/tree/main/research/ai-guzheng">AI × Guzheng benchmark code and results</a></p>
+        </li>
+        <li>
+          <h3>BETA-Safe</h3>
+          <p class="label">Ongoing computational investigation · Computer vision</p>
+          <p>I tested MoveNet SinglePose Lightning on 86 frames from four climbing videos. Mean normalized keypoint displacement was 0.074 in low light, 0.177 at lower resolution, and 0.247 with synthetic occlusion. Confidence was weakly associated with lower stability under occlusion (r = −0.125 with reliability). The pilot measured repeatability against the model’s clean-frame predictions and used no anatomical ground truth.</p>
+          <a class="research-figure" href="../assets/images/portfolio/beta-safe-benchmark.webp"><img src="../assets/images/portfolio/beta-safe-benchmark.webp" width="1000" height="475" alt="Open the BETA-Safe chart comparing mean keypoint displacement in low light, low resolution, and occlusion" loading="lazy"></a>
+          <p><a href="https://github.com/angela1-creates/angela1-creates.github.io/tree/main/research/beta-safe">BETA-Safe benchmark code and results</a></p>
+        </li>
+      </ul>
+    </section>
+    <section class="secondary" aria-labelledby="scientific-research">
+      <h2 id="scientific-research">Independent scientific research</h2>
+      <ul class="research-list">
+        <li><h3>From Brain Research to Crime Headlines</h3><p class="label">Manuscript in preparation · Worked example completed</p><p>The protocol matches claims in headlines, subheadings, and article bodies to the original neuroimaging paper and its institutional or journal coverage. A codebook records shifts in causation, individual prediction, measured outcome, generalization, and uncertainty. In one worked example, a headline reframed felony rearrest as reoffending and implied individual prediction. How often those shifts occur remains to be established through independent coding.</p></li>
+        <li><h3>Diagnostic Delay in Adult Refsum Disease</h3><p class="label">Working manuscript · Screening and verification in progress</p><p>I developed a framework that tracks symptom onset, eye assessment, referral, testing, results, and confirmed diagnosis as distinct milestones. The extraction matrix records each reported event and flags missing or uncertain dates. Full-text screening and verification of the extracted milestones are ongoing.</p></li>
+        <li><h3>Adult Refsum Disease: A Narrative Review of Pathophysiology, Clinical Manifestations, Diagnosis, and Treatment</h3><p class="label">Version 2 · Published preprint on Zenodo</p><p><a href="https://doi.org/10.5281/zenodo.24961210">DOI 10.5281/zenodo.24961210</a></p></li>
+      </ul>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="../#experiments">See early concepts and ongoing experiments</a></div></footer>
+</body>
+</html>

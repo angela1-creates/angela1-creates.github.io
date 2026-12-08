@@ -1,0 +1,354 @@
+{
+  "question": "Which representation best generalizes across guzheng recording sources, and does calibrated abstention reduce errors?",
+  "seed": 2027,
+  "classes": [
+    "vibrato",
+    "upward_portamento",
+    "downward_portamento",
+    "returning_portamento",
+    "glissando",
+    "tremolo",
+    "harmonics",
+    "plucks"
+  ],
+  "sample_counts": {
+    "train": 2389,
+    "validation": 253,
+    "test": 257
+  },
+  "domain_evidence": {
+    "train_path_prefixes": [
+      "KONTAKT",
+      "yrs"
+    ],
+    "validation_path_prefixes": [
+      "record",
+      "record4",
+      "record5"
+    ],
+    "test_path_prefixes": [
+      "record",
+      "record4",
+      "record5"
+    ]
+  },
+  "models": {
+    "majority": {
+      "accuracy": 0.0933852140077821,
+      "macro_f1": 0.021352313167259787,
+      "ece_10_bins": 0.9066147859922179,
+      "abstention": {
+        "confidence_gte_0.50": {
+          "coverage": 1.0,
+          "accuracy": 0.0933852140077821
+        },
+        "confidence_gte_0.60": {
+          "coverage": 1.0,
+          "accuracy": 0.0933852140077821
+        },
+        "confidence_gte_0.70": {
+          "coverage": 1.0,
+          "accuracy": 0.0933852140077821
+        },
+        "confidence_gte_0.80": {
+          "coverage": 1.0,
+          "accuracy": 0.0933852140077821
+        }
+      },
+      "per_class_recall": {
+        "vibrato": 0.0,
+        "upward_portamento": 1.0,
+        "downward_portamento": 0.0,
+        "returning_portamento": 0.0,
+        "glissando": 0.0,
+        "tremolo": 0.0,
+        "harmonics": 0.0,
+        "plucks": 0.0
+      }
+    },
+    "mel": {
+      "feature_dimensions": 384,
+      "temperature_selected_on_validation": 8.0,
+      "validation_macro_f1": 0.23148474812201503,
+      "test_uncalibrated": {
+        "accuracy": 0.2140077821011673,
+        "macro_f1": 0.21826156859434093,
+        "ece_10_bins": 0.4683308016929182,
+        "abstention": {
+          "confidence_gte_0.50": {
+            "coverage": 0.7976653696498055,
+            "accuracy": 0.2146341463414634
+          },
+          "confidence_gte_0.60": {
+            "coverage": 0.6575875486381323,
+            "accuracy": 0.22485207100591717
+          },
+          "confidence_gte_0.70": {
+            "coverage": 0.47470817120622566,
+            "accuracy": 0.22950819672131148
+          },
+          "confidence_gte_0.80": {
+            "coverage": 0.28793774319066145,
+            "accuracy": 0.17567567567567569
+          }
+        },
+        "per_class_recall": {
+          "vibrato": 0.09523809523809523,
+          "upward_portamento": 0.25,
+          "downward_portamento": 0.2692307692307692,
+          "returning_portamento": 0.14893617021276595,
+          "glissando": 0.7307692307692307,
+          "tremolo": 0.7857142857142857,
+          "harmonics": 0.06451612903225806,
+          "plucks": 0.014705882352941176
+        }
+      },
+      "test_calibrated": {
+        "accuracy": 0.2140077821011673,
+        "macro_f1": 0.21826156859434093,
+        "ece_10_bins": 0.08433038732652998,
+        "abstention": {
+          "confidence_gte_0.50": {
+            "coverage": 0.019455252918287938,
+            "accuracy": 0.8
+          },
+          "confidence_gte_0.60": {
+            "coverage": 0.0038910505836575876,
+            "accuracy": 1.0
+          },
+          "confidence_gte_0.70": {
+            "coverage": 0.0,
+            "accuracy": null
+          },
+          "confidence_gte_0.80": {
+            "coverage": 0.0,
+            "accuracy": null
+          }
+        },
+        "per_class_recall": {
+          "vibrato": 0.09523809523809523,
+          "upward_portamento": 0.25,
+          "downward_portamento": 0.2692307692307692,
+          "returning_portamento": 0.14893617021276595,
+          "glissando": 0.7307692307692307,
+          "tremolo": 0.7857142857142857,
+          "harmonics": 0.06451612903225806,
+          "plucks": 0.014705882352941176
+        }
+      }
+    },
+    "cqt": {
+      "feature_dimensions": 384,
+      "temperature_selected_on_validation": 8.0,
+      "validation_macro_f1": 0.17927619417332152,
+      "test_uncalibrated": {
+        "accuracy": 0.19066147859922178,
+        "macro_f1": 0.19715090538042873,
+        "ece_10_bins": 0.4626742115512433,
+        "abstention": {
+          "confidence_gte_0.50": {
+            "coverage": 0.7821011673151751,
+            "accuracy": 0.17412935323383086
+          },
+          "confidence_gte_0.60": {
+            "coverage": 0.6108949416342413,
+            "accuracy": 0.1592356687898089
+          },
+          "confidence_gte_0.70": {
+            "coverage": 0.4085603112840467,
+            "accuracy": 0.1523809523809524
+          },
+          "confidence_gte_0.80": {
+            "coverage": 0.23735408560311283,
+            "accuracy": 0.18032786885245902
+          }
+        },
+        "per_class_recall": {
+          "vibrato": 0.19047619047619047,
+          "upward_portamento": 0.08333333333333333,
+          "downward_portamento": 0.46153846153846156,
+          "returning_portamento": 0.0425531914893617,
+          "glissando": 0.5769230769230769,
+          "tremolo": 0.5,
+          "harmonics": 0.22580645161290322,
+          "plucks": 0.0
+        }
+      },
+      "test_calibrated": {
+        "accuracy": 0.19066147859922178,
+        "macro_f1": 0.19715090538042873,
+        "ece_10_bins": 0.060489667702741653,
+        "abstention": {
+          "confidence_gte_0.50": {
+            "coverage": 0.0,
+            "accuracy": null
+          },
+          "confidence_gte_0.60": {
+            "coverage": 0.0,
+            "accuracy": null
+          },
+          "confidence_gte_0.70": {
+            "coverage": 0.0,
+            "accuracy": null
+          },
+          "confidence_gte_0.80": {
+            "coverage": 0.0,
+            "accuracy": null
+          }
+        },
+        "per_class_recall": {
+          "vibrato": 0.19047619047619047,
+          "upward_portamento": 0.08333333333333333,
+          "downward_portamento": 0.46153846153846156,
+          "returning_portamento": 0.0425531914893617,
+          "glissando": 0.5769230769230769,
+          "tremolo": 0.5,
+          "harmonics": 0.22580645161290322,
+          "plucks": 0.0
+        }
+      }
+    },
+    "chroma": {
+      "feature_dimensions": 384,
+      "temperature_selected_on_validation": 3.9999999999999982,
+      "validation_macro_f1": 0.25783680727358516,
+      "test_uncalibrated": {
+        "accuracy": 0.22178988326848248,
+        "macro_f1": 0.2138578693880362,
+        "ece_10_bins": 0.19792112940016424,
+        "abstention": {
+          "confidence_gte_0.50": {
+            "coverage": 0.25680933852140075,
+            "accuracy": 0.36363636363636365
+          },
+          "confidence_gte_0.60": {
+            "coverage": 0.17898832684824903,
+            "accuracy": 0.391304347826087
+          },
+          "confidence_gte_0.70": {
+            "coverage": 0.10894941634241245,
+            "accuracy": 0.4642857142857143
+          },
+          "confidence_gte_0.80": {
+            "coverage": 0.05058365758754864,
+            "accuracy": 0.46153846153846156
+          }
+        },
+        "per_class_recall": {
+          "vibrato": 0.09523809523809523,
+          "upward_portamento": 0.125,
+          "downward_portamento": 0.4230769230769231,
+          "returning_portamento": 0.14893617021276595,
+          "glissando": 0.9230769230769231,
+          "tremolo": 0.2857142857142857,
+          "harmonics": 0.03225806451612903,
+          "plucks": 0.07352941176470588
+        }
+      },
+      "test_calibrated": {
+        "accuracy": 0.22178988326848248,
+        "macro_f1": 0.2138578693880362,
+        "ece_10_bins": 0.03371352038494807,
+        "abstention": {
+          "confidence_gte_0.50": {
+            "coverage": 0.0,
+            "accuracy": null
+          },
+          "confidence_gte_0.60": {
+            "coverage": 0.0,
+            "accuracy": null
+          },
+          "confidence_gte_0.70": {
+            "coverage": 0.0,
+            "accuracy": null
+          },
+          "confidence_gte_0.80": {
+            "coverage": 0.0,
+            "accuracy": null
+          }
+        },
+        "per_class_recall": {
+          "vibrato": 0.09523809523809523,
+          "upward_portamento": 0.125,
+          "downward_portamento": 0.4230769230769231,
+          "returning_portamento": 0.14893617021276595,
+          "glissando": 0.9230769230769231,
+          "tremolo": 0.2857142857142857,
+          "harmonics": 0.03225806451612903,
+          "plucks": 0.07352941176470588
+        }
+      }
+    },
+    "fusion": {
+      "feature_dimensions": 1152,
+      "temperature_selected_on_validation": 8.0,
+      "validation_macro_f1": 0.28098293862999746,
+      "test_uncalibrated": {
+        "accuracy": 0.25680933852140075,
+        "macro_f1": 0.2648557391469473,
+        "ece_10_bins": 0.5621594975662603,
+        "abstention": {
+          "confidence_gte_0.50": {
+            "coverage": 0.9221789883268483,
+            "accuracy": 0.25738396624472576
+          },
+          "confidence_gte_0.60": {
+            "coverage": 0.8326848249027238,
+            "accuracy": 0.2616822429906542
+          },
+          "confidence_gte_0.70": {
+            "coverage": 0.7237354085603113,
+            "accuracy": 0.2903225806451613
+          },
+          "confidence_gte_0.80": {
+            "coverage": 0.5992217898832685,
+            "accuracy": 0.3181818181818182
+          }
+        },
+        "per_class_recall": {
+          "vibrato": 0.2857142857142857,
+          "upward_portamento": 0.25,
+          "downward_portamento": 0.23076923076923078,
+          "returning_portamento": 0.1276595744680851,
+          "glissando": 0.7307692307692307,
+          "tremolo": 0.9285714285714286,
+          "harmonics": 0.25806451612903225,
+          "plucks": 0.029411764705882353
+        }
+      },
+      "test_calibrated": {
+        "accuracy": 0.25680933852140075,
+        "macro_f1": 0.2648557391469473,
+        "ece_10_bins": 0.10167686838352262,
+        "abstention": {
+          "confidence_gte_0.50": {
+            "coverage": 0.10894941634241245,
+            "accuracy": 0.6785714285714286
+          },
+          "confidence_gte_0.60": {
+            "coverage": 0.03501945525291829,
+            "accuracy": 0.7777777777777778
+          },
+          "confidence_gte_0.70": {
+            "coverage": 0.007782101167315175,
+            "accuracy": 1.0
+          },
+          "confidence_gte_0.80": {
+            "coverage": 0.0,
+            "accuracy": null
+          }
+        },
+        "per_class_recall": {
+          "vibrato": 0.2857142857142857,
+          "upward_portamento": 0.25,
+          "downward_portamento": 0.23076923076923078,
+          "returning_portamento": 0.1276595744680851,
+          "glissando": 0.7307692307692307,
+          "tremolo": 0.9285714285714286,
+          "harmonics": 0.25806451612903225,
+          "plucks": 0.029411764705882353
+        }
+      }
+    }
+  }
+}

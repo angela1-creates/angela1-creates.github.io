@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Angela — Designer · Artist · Builder</title>
-  <meta name="description" content="Angela — artist, designer, creative technologist, and builder from San Jose, CA. UX, HCI, AI-assisted creativity, and visual storytelling." />
+  <meta name="description" content="Angela — artist, designer, creative technologist, and builder. UX, HCI, AI-assisted creativity, and visual storytelling." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
@@ -107,7 +107,7 @@
       <li><a href="#learning"    class="link-under hover:text-stone-900 transition-colors">Learning</a></li>
       <li><a href="#about"       class="link-under hover:text-stone-900 transition-colors">About</a></li>
       <li>
-        <a href="#contact" class="text-stone-900 border border-stone-300 rounded-full px-4 py-1.5 hover:bg-stone-900 hover:text-white hover:border-stone-900 transition-all duration-200 text-xs tracking-wide">Contact</a>
+        <a href="/technical-portfolio/" class="text-stone-900 border border-stone-300 rounded-full px-4 py-1.5 hover:bg-stone-900 hover:text-white hover:border-stone-900 transition-all duration-200 text-xs tracking-wide">Technical portfolio</a>
       </li>
     </ul>
 
@@ -128,7 +128,7 @@
       <li><a href="#community"   class="hover:text-stone-900" onclick="closeMobile()">Community</a></li>
       <li><a href="#learning"    class="hover:text-stone-900" onclick="closeMobile()">Learning</a></li>
       <li><a href="#about"       class="hover:text-stone-900" onclick="closeMobile()">About</a></li>
-      <li><a href="#contact"     class="hover:text-stone-900" onclick="closeMobile()">Contact</a></li>
+      <li><a href="/technical-portfolio/"     class="hover:text-stone-900" onclick="closeMobile()">Technical portfolio</a></li>
     </ul>
   </div>
 </nav>
@@ -154,7 +154,7 @@
 
       <!-- Eyebrow -->
       <p class="text-xs font-medium tracking-[.18em] text-stone-400 uppercase mb-8 reveal">
-        San Jose, CA &nbsp;·&nbsp; Archbishop Mitty High School &nbsp;·&nbsp; Class of 2028
+        2027 YoungArts Award in Design
       </p>
 
       <!-- Name -->
@@ -177,8 +177,8 @@
         <a href="#art" class="text-stone-600 text-sm font-medium px-6 py-3 rounded-full border border-stone-300 hover:border-stone-600 hover:text-stone-900 transition-all duration-200">
           See Artwork
         </a>
-        <a href="#contact" class="text-stone-400 text-sm font-medium hover:text-stone-800 transition-colors duration-200 link-under">
-          Get in touch →
+        <a href="/technical-portfolio/" class="text-stone-400 text-sm font-medium hover:text-stone-800 transition-colors duration-200 link-under">
+          Technical portfolio &rarr;
         </a>
       </div>
 
@@ -201,23 +201,33 @@
     </div>
     
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Card - MemQuest -->
+      <a href="/projects/memquest/"
+         class="project-card reveal group block rounded-2xl overflow-hidden border border-stone-100 bg-stone-50 hover:border-stone-200">
+        <div class="aspect-[4/3] relative overflow-hidden bg-[#09121e]">
+          <img src="/projects/memquest/images/thumbnail.jpg"
+               alt="MemQuest Scan result showing a Boston Tea Party match and historical character"
+               class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#09121e]/70 via-transparent to-transparent"></div>
+          <span class="tag absolute bottom-3 left-3 z-10" style="background:rgba(9,18,30,.82);border-color:#e8c775;color:#f5df9a;">Working prototype &middot; WebXR</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-medium text-stone-900 mb-2 group-hover:text-stone-600 transition-colors">MemQuest &mdash; Interactive History with WebXR</h3>
+          <p class="text-sm text-stone-500 font-light leading-relaxed mb-4">A mobile-first history learning experience combining on-device text recognition, image-target AR, historical characters, an interactive 3D harbor, evidence exploration, challenges, and device-local progress.</p>
+          <span class="text-xs text-stone-400 font-medium flex items-center gap-1 group-hover:gap-2 transition-all">
+            View case study
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
+        </div>
+      </a>
+
       <!-- Card — BETA -->
       <article class="project-card reveal group rounded-2xl overflow-hidden border border-stone-100 bg-stone-50 hover:border-stone-200">
         <a href="/projects/BETA.html" class="block">
           <div class="aspect-[4/3] relative overflow-hidden bg-[#e8e5de]">
-            <img src="/assets/images/beta-route-wall.png" alt="Indoor bouldering wall with colorful climbing holds" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+            <img src="/assets/images/portfolio/route-lab.webp" alt="BETA Route Lab with the Feet First study, hand and foot markers, and prediction controls" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
             <div class="absolute inset-0 bg-gradient-to-t from-[#17201d]/60 via-transparent to-transparent"></div>
-            <div class="absolute inset-x-4 top-4 rounded-xl bg-[#17201d]/90 p-4 text-white shadow-xl backdrop-blur-sm" aria-hidden="true">
-              <span class="block text-[10px] font-semibold uppercase tracking-[.18em] text-[#ffb342]">BETA</span>
-              <strong class="mt-1 block text-lg leading-tight">Climbing is better together.</strong>
-              <div class="mt-3 flex flex-wrap gap-1.5 text-[9px] font-medium text-white/85">
-                <span class="rounded-full border border-white/25 px-2 py-1">Route Lab</span>
-                <span class="rounded-full border border-white/25 px-2 py-1">My Climbs</span>
-                <span class="rounded-full border border-white/25 px-2 py-1">Challenges</span>
-                <span class="rounded-full border border-white/25 px-2 py-1">Connect</span>
-              </div>
-            </div>
-            <span class="tag absolute bottom-3 left-3 z-10" style="background:rgba(23,32,29,.88);border-color:#a9b9b2;color:#f7f6f1;">Product Design &middot; Social Climbing &middot; HCI</span>
+            <span class="tag absolute bottom-3 left-3 z-10" style="background:rgba(23,32,29,.88);border-color:#a9b9b2;color:#f7f6f1;">Beta prototype &middot; Social climbing</span>
           </div>
         </a>
         <div class="p-6">
@@ -234,13 +244,13 @@
       <a href="projects/seen/index.html"
          class="project-card reveal reveal-delay-2 group block rounded-2xl overflow-hidden border border-stone-100 bg-stone-50 hover:border-stone-200">
         <div class="aspect-[4/3] relative overflow-hidden bg-[#f5ecef]">
-          <img src="/projects/seen/images/seen-reflection.jpg"
-               alt="An open notebook, pen, and question cards arranged on a quiet desk"
+          <img src="/assets/images/portfolio/seen-visit-brief.webp"
+               alt="SEEN appointment brief with fictional example responses"
                loading="lazy"
                decoding="async"
                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
           <div class="absolute inset-0 bg-gradient-to-t from-[#3d273c]/45 via-transparent to-transparent"></div>
-          <span class="tag absolute bottom-3 left-3 z-10" style="background:rgba(61,39,60,.84);border-color:#e8b1ab;color:#fffaf5;">Product Design · HCI · Health</span>
+          <span class="tag absolute bottom-3 left-3 z-10" style="background:rgba(61,39,60,.84);border-color:#e8b1ab;color:#fffaf5;">Working prototype · Health communication</span>
         </div>
         <div class="p-6">
           <h3 class="font-medium text-stone-900 mb-2 group-hover:text-stone-600 transition-colors">Seen — Period-Pain Conversation Companion</h3>
@@ -255,27 +265,13 @@
       <!-- Card - Family Weekly -->
       <a href="/projects/familyweekly/"
          class="project-card reveal group block rounded-2xl overflow-hidden border border-stone-100 bg-stone-50 hover:border-stone-200">
-        <div class="aspect-[4/3] relative overflow-hidden bg-[#e8e1d5] p-7">
-          <div class="absolute inset-x-7 top-7 bottom-7 rotate-[-2deg] border border-[#294f43]/20 bg-[#fffdf8] p-5 shadow-xl transition-transform duration-500 group-hover:rotate-0 group-hover:scale-[1.02]">
-            <div class="flex items-end justify-between border-b-2 border-[#294f43] pb-2">
-              <p class="display text-2xl leading-none text-[#294f43]">Family Weekly</p>
-              <p class="text-[8px] uppercase tracking-[.18em] text-stone-500">Issue No. 01</p>
-            </div>
-            <div class="mt-4 grid grid-cols-[1.2fr_.8fr] gap-3">
-              <div class="h-24 bg-[#c8d5c9] p-3">
-                <div class="h-full border border-[#294f43]/20 bg-[#f1e4c9]"></div>
-              </div>
-              <div>
-                <div class="mb-2 h-2 w-full bg-[#294f43]"></div>
-                <div class="mb-1 h-1 w-5/6 bg-stone-300"></div>
-                <div class="mb-1 h-1 w-full bg-stone-300"></div>
-                <div class="mb-1 h-1 w-4/5 bg-stone-300"></div>
-              </div>
-            </div>
-            <p class="mt-4 border-t border-stone-200 pt-3 text-[9px] uppercase tracking-[.16em] text-[#9b5f3f]">Small moments, saved for you</p>
-          </div>
+        <div class="aspect-[4/3] relative overflow-hidden bg-[#e8e1d5]">
+          <img src="/assets/images/portfolio/family-newspaper.webp"
+               alt="Family Weekly editor and print preview for a fictional family issue"
+               loading="lazy" decoding="async"
+               class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]" />
           <div class="absolute inset-0 bg-gradient-to-t from-[#294f43]/30 via-transparent to-transparent"></div>
-          <span class="tag absolute bottom-3 left-3 z-10" style="background:rgba(41,79,67,.9);border-color:#d8c7aa;color:#fffdf8;">Service Design &middot; HCI &middot; Accessibility</span>
+          <span class="tag absolute bottom-3 left-3 z-10" style="background:rgba(41,79,67,.9);border-color:#d8c7aa;color:#fffdf8;">Working prototype &middot; Accessibility</span>
         </div>
         <div class="p-6">
           <h3 class="font-medium text-stone-900 mb-2 group-hover:text-stone-600 transition-colors">Family Weekly</h3>
@@ -287,25 +283,6 @@
         </div>
       </a>
 
-      <!-- Card - MemQuest -->
-      <a href="/projects/memquest/"
-         class="project-card reveal group block rounded-2xl overflow-hidden border border-stone-100 bg-stone-50 hover:border-stone-200">
-        <div class="aspect-[4/3] relative overflow-hidden bg-[#09121e]">
-          <img src="/projects/memquest/images/thumbnail.jpg"
-               alt="MemQuest Scan result showing a Boston Tea Party match and historical character"
-               class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
-          <div class="absolute inset-0 bg-gradient-to-t from-[#09121e]/70 via-transparent to-transparent"></div>
-          <span class="tag absolute bottom-3 left-3 z-10" style="background:rgba(9,18,30,.82);border-color:#e8c775;color:#f5df9a;">WebXR &middot; HCI &middot; Learning</span>
-        </div>
-        <div class="p-6">
-          <h3 class="font-medium text-stone-900 mb-2 group-hover:text-stone-600 transition-colors">MemQuest &mdash; Interactive History with WebXR</h3>
-          <p class="text-sm text-stone-500 font-light leading-relaxed mb-4">A mobile-first history learning experience combining on-device text recognition, image-target AR, historical characters, an interactive 3D harbor, evidence exploration, challenges, and device-local progress.</p>
-          <span class="text-xs text-stone-400 font-medium flex items-center gap-1 group-hover:gap-2 transition-all">
-            View case study
-            <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </span>
-        </div>
-      </a>
       <!-- Card — Ghost Maid -->
       <a href="/projects/ghost-maid/"
          class="project-card reveal group block rounded-2xl overflow-hidden border border-stone-100 bg-stone-50 hover:border-stone-200">
@@ -429,7 +406,7 @@
               </div>
             </div>
           </div>
-          <span class="tag relative z-30 absolute bottom-3 left-3" style="background:rgba(28,15,5,0.7);border-color:#f2c043;color:#f2c043;">Comic · Design · Travel</span>
+          <span class="tag relative z-30 absolute bottom-3 left-3" style="background:rgba(28,15,5,0.7);border-color:#f2c043;color:#f2c043;">Concept comic</span>
         </div>
         <div class="p-6">
           <h3 class="font-medium text-stone-900 mb-2 group-hover:text-stone-600 transition-colors">Historical Place Stories — Comic</h3>
@@ -490,7 +467,7 @@
             <rect x="228" y="220" width="100" height="2" rx="1" fill="#3a3530" opacity=".12"/>
             <rect x="228" y="228" width="110" height="2" rx="1" fill="#3a3530" opacity=".09"/>
           </svg>
-          <span class="tag relative z-10 absolute bottom-3 left-3" style="background:rgba(26,23,20,0.75);border-color:#b8966a;color:#b8966a;">Narrative · Interaction · Design</span>
+          <span class="tag relative z-10 absolute bottom-3 left-3" style="background:rgba(26,23,20,0.75);border-color:#b8966a;color:#b8966a;">Early interactive prototype</span>
         </div>
         <div class="p-6">
           <h3 class="font-medium text-stone-900 mb-2 group-hover:text-stone-600 transition-colors">Historical Place Stories — Early Prototype</h3>
@@ -608,7 +585,7 @@
                          rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200
                          flex-shrink-0">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-              Live
+              Working experiment
             </span>
           </div>
 
@@ -649,7 +626,7 @@
 
             <span class="text-xs font-medium px-2 py-0.5 rounded-full
                          bg-violet-50 text-violet-600 border border-violet-200 flex-shrink-0">
-              Ongoing
+              Ongoing experiment
             </span>
           </div>
 
@@ -692,7 +669,7 @@
 
             <span class="text-xs font-medium px-2 py-0.5 rounded-full
                          bg-emerald-50 text-emerald-600 border border-emerald-200 flex-shrink-0">
-              Exploring
+              Concept exploration
             </span>
           </div>
 
@@ -1121,7 +1098,7 @@
           <span class="tag">Co-President</span>
         </div>
         <h3 class="font-medium text-stone-900 text-lg mb-1">True Crime Club</h3>
-        <p class="text-sm text-stone-400 mb-4 font-light">Archbishop Mitty High School</p>
+        <p class="text-sm text-stone-400 mb-4 font-light">August 2025–present</p>
         <p class="text-sm text-stone-600 font-light leading-relaxed">As co-president, I helped revive a previously inactive club and shifted our focus toward the psychology and neuroscience behind criminal behavior. I introduced icebreaker games, small-group activities, and interactive discussions to make meetings more engaging and help members get to know each other. We explored offender motives, patterns of behavior, and real cases from different perspectives. Participation grew to around 30 students per meeting, with approximately 200 members in the club.</p>
         <div class="mt-5 flex gap-4 text-xs text-stone-400 font-medium">
           <span>~30 / meeting</span>
@@ -1139,7 +1116,7 @@
           <span class="tag">Teaching Assistant</span>
         </div>
         <h3 class="font-medium text-stone-900 text-lg mb-1">CalColor Academy</h3>
-        <p class="text-sm text-stone-400 mb-4 font-light">Youth Art &amp; Mentorship</p>
+        <p class="text-sm text-stone-400 mb-4 font-light">Summer sessions, June 2024 and June 2025</p>
         <p class="text-sm text-stone-600 font-light leading-relaxed">I mentor younger students through drawing, painting, and creative projects, encouraging them to experiment, take creative risks, and develop their own ideas and visual storytelling skills. I focus on building their confidence and curiosity alongside technical skills. Teaching younger artists has also strengthened my communication skills and changed how I think about my own creative process.</p>
       </div>
 
@@ -1289,7 +1266,7 @@
         <div class="p-5 rounded-2xl bg-stone-50 border border-stone-100">
           <p class="text-xs font-medium tracking-widest text-stone-400 uppercase mb-3">Awards</p>
           <ul class="space-y-1.5 text-xs text-stone-600 font-light">
-            <li class="flex items-start gap-2"><span class="text-stone-300 mt-0.5">—</span><span>National Merit Commended Scholar &nbsp;<span class="text-stone-400">Class of 2028</span></span></li>
+            <li class="flex items-start gap-2"><span class="text-stone-300 mt-0.5">—</span><span>2027 YoungArts Award in Design</span></li>
             <li class="flex items-start gap-2"><span class="text-stone-300 mt-1">—</span><span>CSF Sophomore 1–2 Scholar</span></li>
             <li class="flex items-start gap-2"><span class="text-stone-300 mt-1">—</span><span>Principal’s Honor Roll &nbsp;<span class="text-stone-400">2024–2025</span></span></li>
             <li class="flex items-start gap-2"><span class="text-stone-300 mt-1">—</span><span>Silver Key, Scholastic Art &amp; Writing Awards &nbsp;<span class="text-stone-400">2024</span></span></li>
@@ -1300,9 +1277,9 @@
         <div class="p-5 rounded-2xl bg-stone-50 border border-stone-100">
           <p class="text-xs font-medium tracking-widest text-stone-400 uppercase mb-3">Leadership &amp; Service</p>
           <ul class="space-y-1.5 text-xs text-stone-600 font-light">
-            <li class="flex items-start gap-2"><span class="text-stone-300 mt-0.5">—</span><span>Co-President, Crime Club, Archbishop Mitty &nbsp;<span class="text-stone-400">2024–present</span></span></li>
+            <li class="flex items-start gap-2"><span class="text-stone-300 mt-0.5">—</span><span>Co-President, True Crime Club &nbsp;<span class="text-stone-400">August 2025–present</span></span></li>
             <li class="flex items-start gap-2"><span class="text-stone-300 mt-1">—</span><span>Camp Lead, Area Youth Ministry (Robotics) &nbsp;<span class="text-stone-400">2025</span></span></li>
-            <li class="flex items-start gap-2"><span class="text-stone-300 mt-1">—</span><span>Teaching Assistant, Calcolor Academy Summer Camps &nbsp;<span class="text-stone-400">2023–2024</span></span></li>
+            <li class="flex items-start gap-2"><span class="text-stone-300 mt-1">—</span><span>Teaching Assistant, CalColor Academy Summer Camps &nbsp;<span class="text-stone-400">June 2024 and June 2025</span></span></li>
             <li class="flex items-start gap-2"><span class="text-stone-300 mt-1">—</span><span>Guzheng, CA Youth Chinese Symphony – Los Altos Rotary &nbsp;<span class="text-stone-400">Aug 2025</span></span></li>
             <li class="flex items-start gap-2"><span class="text-stone-300 mt-1">—</span><span>Stage Performance, Musical Theater &nbsp;<span class="text-stone-400">2021–2025</span></span></li>
             <li class="flex items-start gap-2"><span class="text-stone-300 mt-1">—</span><span>Member, Finance Club, Archbishop Mitty &nbsp;<span class="text-stone-400">2024–2025</span></span></li>
@@ -1324,32 +1301,12 @@
 
     <div class="max-w-2xl reveal">
       <span class="block w-10 h-px bg-stone-600 mb-8"></span>
-      <h2 class="display text-4xl md:text-5xl text-white mb-6">Get in touch</h2>
-      <p class="text-stone-400 font-light leading-relaxed mb-10 text-lg">I'm always happy to connect — whether it's about design, art, collaboration, or just saying hello.</p>
+      <h2 class="display text-4xl md:text-5xl text-white mb-6">Find my work</h2>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 gap-5 reveal reveal-delay-1">
 
-      <div id="email-card" onclick="openEmail()" class="group flex items-center gap-4 p-5 rounded-2xl border border-stone-700 hover:border-stone-500 hover:bg-stone-800 transition-all duration-200 cursor-pointer">
-        <div class="w-10 h-10 rounded-xl bg-stone-700 group-hover:bg-stone-600 flex items-center justify-center flex-shrink-0 transition-colors">
-          <svg class="w-5 h-5 text-stone-300" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
-        </div>
-        <div>
-          <p class="text-xs text-stone-500 uppercase tracking-wider mb-0.5">Email</p>
-          <p id="email-display" class="text-sm text-stone-300 font-light">Send a message</p>
-        </div>
-      </div>
-
-      <a href="https://www.linkedin.com/in/angela-wan-69b12835a/" target="_blank"
-         class="group flex items-center gap-4 p-5 rounded-2xl border border-stone-700 hover:border-stone-500 hover:bg-stone-800 transition-all duration-200">
-        <div class="w-10 h-10 rounded-xl bg-stone-700 group-hover:bg-stone-600 flex items-center justify-center flex-shrink-0 transition-colors">
-          <svg class="w-5 h-5 text-stone-300" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        </div>
-        <div>
-          <p class="text-xs text-stone-500 uppercase tracking-wider mb-0.5">LinkedIn</p>
-          <p class="text-sm text-stone-300 font-light">View profile</p>
-        </div>
-      </a>
+      <a href="https://github.com/angela1-creates" class="text-stone-100 font-medium underline underline-offset-4">GitHub profile</a>
 
     </div>
 
@@ -1363,7 +1320,7 @@
 <footer class="bg-stone-900 border-t border-stone-800 px-6 md:px-12 py-8">
   <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-stone-600">
     <p class="font-medium">Angela &nbsp;·&nbsp; angela1-creates</p>
-    <p>Designed &amp; built with care &nbsp;·&nbsp; San Jose, CA &nbsp;·&nbsp; 2025</p>
+    <p>Designed &amp; built with care &nbsp;·&nbsp; 2025</p>
   </div>
 </footer>
 
@@ -1421,13 +1378,6 @@
   }, 1500);
 
   /* Art tabs removed — all pieces shown together */
-  /* ── Email obfuscation ────────────────────────────── */
-  function openEmail() {
-    const u = ['angela', 'wan915'];
-    const d = ['gmail', 'com'];
-    window.location.href = 'mailto:' + u.join('') + '@' + d.join('.');
-  }
-
   /* ── Lightbox ─────────────────────────────────────── */
   function openLightbox(src, caption) {
     const lb = document.getElementById('lightbox');

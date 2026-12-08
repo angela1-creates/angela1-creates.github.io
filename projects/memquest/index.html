@@ -32,7 +32,7 @@
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
         Angela
       </a>
-      <span class="text-xs uppercase tracking-widest text-stone-400">Project</span>
+      <a href="https://github.com/angela1-creates/MemQuest" class="text-sm font-medium text-stone-700 underline underline-offset-4">Source on GitHub</a>
     </div>
   </nav>
 
@@ -67,7 +67,11 @@
         <article>
           <span class="gold-rule mb-6"></span><p class="eyebrow text-stone-500 mb-4">My role</p>
           <h2 class="display text-3xl md:text-4xl mb-5">Designing the experience as a connected system.</h2>
-          <p class="text-stone-600 font-light leading-relaxed">My contributions spanned concept development, interaction and visual design, prototype architecture, implementation, testing, and documentation. I designed the responsive journeys, connected browser OCR and image recognition to historical content, integrated Three.js and WebXR experiences, and shaped a shared learning model for exploration and practice.</p>
+          <ul class="list-disc space-y-3 pl-5 text-stone-600 font-light leading-relaxed">
+            <li>I designed the React scan and study flows. With AI assistance during implementation, I integrated Tesseract.js and MindAR with event matching and historical character overlays.</li>
+            <li>I integrated the Three.js harbor and WebXR flow, with touch and device-orientation controls for the 3D view.</li>
+            <li>I designed the learning model that connects timelines, evidence, practice and device-local progress.</li>
+          </ul>
         </article>
       </div>
     </section>
@@ -157,8 +161,23 @@
         </article>
         <article>
           <span class="gold-rule mb-6"></span><p class="eyebrow text-stone-500 mb-4">Limitations</p>
-          <h2 class="display text-3xl md:text-4xl mb-5">A working prototype, not a finished field system.</h2>
+          <h2 class="display text-3xl md:text-4xl mb-5">Recognition and device support need field testing.</h2>
           <p class="text-stone-600 font-light leading-relaxed">Recognition is limited to configured English events and selected reference covers. Image pose is not plane detection, hit testing, or a persistent world anchor. Browser support for camera, orientation, and immersive XR varies, so real Android devices, lighting conditions, print quality, motion, accessibility, thermal load, and sustained frame rate still need broader field testing.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="px-6 md:px-12 py-16 md:py-20 bg-white border-y border-stone-100" aria-label="Prototype testing and proposed research">
+      <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 md:gap-20">
+        <article>
+          <span class="gold-rule mb-6"></span>
+          <h2 class="display text-3xl md:text-4xl mb-5">What I tested</h2>
+          <p class="text-stone-600 font-light leading-relaxed">Automated checks covered OCR text matching for four events, rejection of ambiguous or unrelated text, image-target routing, scan retries, and mouse and touch controls for ordering tasks. Browser tests with synthetic camera input matched a Boston Tea Party page with Tesseract and recognized two Boston Massacre covers with MindAR.</p>
+        </article>
+        <article>
+          <span class="gold-rule mb-6"></span>
+          <h2 class="display text-3xl md:text-4xl mb-5">Proposed learning study</h2>
+          <p class="text-stone-600 font-light leading-relaxed">When does interface guidance help learners connect historical evidence, and when does it get in the way of their own exploration? I would compare guided and open exploration in the same interactive harbor using the same sources, task, and time limit. I would score written causal explanations with a common evidence-use rubric and compare which sources learners chose to inspect.</p>
         </article>
       </div>
     </section>

@@ -1,0 +1,111 @@
+{
+  "question": "How stable is accessible monocular pose estimation on climbing footage under common recording degradations, and can confidence support abstention?",
+  "model": "MoveNet SinglePose Lightning",
+  "videos": [
+    "p1/green.mp4",
+    "p3/orange.mp4",
+    "p6/green.mp4",
+    "p8/orange.mp4"
+  ],
+  "frames": 86,
+  "reference_warning": "Displacement is measured against the model's clean-frame prediction, not anatomical ground truth.",
+  "clean_mean_keypoint_confidence": 0.2690030882076428,
+  "natural_contact_occlusion": {
+    "visible_contact": {
+      "observations": 186,
+      "mean_confidence": 0.21400549943729114,
+      "fraction_confidence_gte_0.30": 0.16666666666666666
+    },
+    "occluded_contact": {
+      "observations": 90,
+      "mean_confidence": 0.2039014418919881,
+      "fraction_confidence_gte_0.30": 0.15555555555555556
+    }
+  },
+  "conditions": {
+    "low_light": {
+      "mean_confidence": 0.21368461356035826,
+      "mean_normalized_displacement": 0.07356545559965742,
+      "p90_normalized_displacement": 0.2083251208066941,
+      "confidence_vs_negative_error_correlation": 0.4888955877760282,
+      "abstention": {
+        "confidence_gte_0.20": {
+          "coverage": 0.4829001367989056,
+          "mean_normalized_displacement": 0.03041438072116481,
+          "p90_normalized_displacement": 0.050884684547781944
+        },
+        "confidence_gte_0.30": {
+          "coverage": 0.28522571819425446,
+          "mean_normalized_displacement": 0.025247254372603424,
+          "p90_normalized_displacement": 0.036978981643915186
+        },
+        "confidence_gte_0.50": {
+          "coverage": 0.0047879616963064295,
+          "mean_normalized_displacement": 0.010999885853379965,
+          "p90_normalized_displacement": 0.016922922991216185
+        },
+        "confidence_gte_0.70": {
+          "coverage": 0.0,
+          "mean_normalized_displacement": null,
+          "p90_normalized_displacement": null
+        }
+      }
+    },
+    "low_resolution": {
+      "mean_confidence": 0.1747137536224686,
+      "mean_normalized_displacement": 0.17697579460330026,
+      "p90_normalized_displacement": 0.3804661899805069,
+      "confidence_vs_negative_error_correlation": 0.14050076792144303,
+      "abstention": {
+        "confidence_gte_0.20": {
+          "coverage": 0.31053351573187415,
+          "mean_normalized_displacement": 0.14876140990922235,
+          "p90_normalized_displacement": 0.31990800201892844
+        },
+        "confidence_gte_0.30": {
+          "coverage": 0.038303693570451436,
+          "mean_normalized_displacement": 0.10797855207264158,
+          "p90_normalized_displacement": 0.21891509741544724
+        },
+        "confidence_gte_0.50": {
+          "coverage": 0.0,
+          "mean_normalized_displacement": null,
+          "p90_normalized_displacement": null
+        },
+        "confidence_gte_0.70": {
+          "coverage": 0.0,
+          "mean_normalized_displacement": null,
+          "p90_normalized_displacement": null
+        }
+      }
+    },
+    "occlusion": {
+      "mean_confidence": 0.14576767091467344,
+      "mean_normalized_displacement": 0.24654592989385574,
+      "p90_normalized_displacement": 0.4540072709321976,
+      "confidence_vs_negative_error_correlation": -0.12493177955543798,
+      "abstention": {
+        "confidence_gte_0.20": {
+          "coverage": 0.22640218878248974,
+          "mean_normalized_displacement": 0.28891031757761015,
+          "p90_normalized_displacement": 0.5235415101051331
+        },
+        "confidence_gte_0.30": {
+          "coverage": 0.04719562243502052,
+          "mean_normalized_displacement": 0.257922287935904,
+          "p90_normalized_displacement": 0.4286693632602692
+        },
+        "confidence_gte_0.50": {
+          "coverage": 0.0006839945280437756,
+          "mean_normalized_displacement": 0.013930803164839745,
+          "p90_normalized_displacement": 0.013930803164839745
+        },
+        "confidence_gte_0.70": {
+          "coverage": 0.0,
+          "mean_normalized_displacement": null,
+          "p90_normalized_displacement": null
+        }
+      }
+    }
+  }
+}

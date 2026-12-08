@@ -2,7 +2,9 @@
 
 This pilot examines how lighting, resolution, and occlusion affect single-camera pose estimates on climbing footage. It uses MoveNet SinglePose Lightning on 86 sampled frames from four videos in *The Way Up*.
 
-The perturbations were a 65% brightness reduction, 4× spatial downsampling, and a synthetic body-centered occlusion. Mean normalized keypoint displacement from the model’s clean-frame predictions was 0.074, 0.177, and 0.247, respectively. Confidence had a weak negative correlation with stability under synthetic occlusion (r = −0.125). The clean-frame estimates serve as a repeatability reference. The pilot used no anatomical ground truth or climbing safety outcomes.
+The perturbations were a 65% brightness reduction, 4× spatial downsampling, and a synthetic body-centered occlusion. Mean normalized keypoint displacement from the model’s clean-frame predictions was 0.074, 0.177, and 0.247, respectively. Each distance is the Euclidean norm of the difference between the degraded and clean predictions’ MoveNet `(y, x)` coordinates. These coordinates are fractions of the padded 192 × 192 input height and width, respectively. For example, a displacement of 0.247 is about 47 pixels in that square input. The normalization uses the padded image dimensions.
+
+Stability is defined as the negative of this displacement. For each condition, the script pools frame–keypoint pairs and computes Pearson’s correlation between degraded-frame confidence and stability. Under synthetic occlusion, the correlation was weak and negative (r = −0.125), providing little evidence that confidence alone identifies unstable predictions. The 86 frames came from four videos, so the pooled observations can be dependent. The pilot measured repeatability against the model’s clean-frame predictions and used no anatomical ground truth.
 
 ## Reproduce the pilot
 

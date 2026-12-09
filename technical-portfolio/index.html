@@ -22,15 +22,15 @@
     a:hover { color: #111f1a; }
     a:focus-visible { outline: 2px solid #284d40; outline-offset: 4px; }
     .label { color: #4b584d; font-size: .8rem; font-weight: 650; letter-spacing: .06em; }
-    .intro { max-width: 96ch; margin-top: 1.25rem; font-size: 1.05rem; }
+    .intro { margin-top: 1.25rem; font-size: 1.05rem; }
     .hero-heading { display: grid; gap: 1rem; align-items: center; }
     .hero-heading .label { margin: 0 0 .55rem; }
     .intro-banner { border-radius: .65rem; }
     .section-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; padding-bottom: 0; }
     .section-nav a { display: grid; min-height: 2.75rem; place-items: center; border: 1px solid #cbd0c3; border-radius: .5rem; font-weight: 600; }
     @media (min-width: 48rem) {
-      .hero-heading { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(1rem, 4vw, 3rem); }
-      .hero-heading h1 span { display: block; }
+      .hero-heading { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 4vw, 3rem); }
+      .hero-heading h1 { font-size: clamp(1.9rem, 3.7vw, 3rem); }
     }
     @media (max-width: 47.99rem) {
       body > nav { padding-block: .5rem; }
@@ -73,7 +73,7 @@
       <div class="hero-heading">
         <div>
           <p class="label">Angela Wan · <a href="https://youngarts.org/winners-directory/#/?year=2027&amp;discipline=design">2027 YoungArts Winner in Design</a></p>
-          <h1>Technical <span>portfolio</span></h1>
+          <h1>Technical Portfolio</h1>
         </div>
         <img class="intro-banner" src="../assets/images/banner1.jpg" width="1740" height="691" alt="Illustration of Angela playing guzheng, with artwork and creative technology projects. Artist, Designer, Creative Technologist, Builder.">
       </div>

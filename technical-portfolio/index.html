@@ -12,9 +12,9 @@
     .wrap { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
     nav, footer { padding-block: 1rem; }
     nav a, footer a { display: inline-block; padding-block: .35rem; }
-    header { border-block: 1px solid #d8d9ce; padding-block: clamp(1.25rem, 4vw, 2.75rem); background: #eef0e7; }
+    header { border-block: 1px solid #ddd4c5; padding-block: clamp(1.25rem, 4vw, 2.75rem); background: #f1ebe1; }
     h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.08; margin: 0; }
-    h1 { font-size: clamp(2.6rem, 8vw, 5.5rem); letter-spacing: -.045em; }
+    h1 { font-size: clamp(2.25rem, 5.8vw, 4rem); letter-spacing: -.045em; }
     h2 { font-size: clamp(1.9rem, 4vw, 2.9rem); }
     h3 { font-size: 1.7rem; }
     p { margin: .75rem 0 0; }
@@ -22,18 +22,20 @@
     a:hover { color: #111f1a; }
     a:focus-visible { outline: 2px solid #284d40; outline-offset: 4px; }
     .label { color: #4b584d; font-size: .8rem; font-weight: 650; letter-spacing: .06em; }
-    .intro { max-width: 39rem; font-size: 1.12rem; }
-    .intro-layout { display: grid; gap: 1.1rem; align-items: center; }
-    .intro-banner { border: 1px solid #d8d9ce; border-radius: .75rem; }
+    .intro { max-width: 96ch; margin-top: 1.25rem; font-size: 1.05rem; }
+    .hero-heading { display: grid; gap: 1rem; align-items: center; }
+    .hero-heading .label { margin: 0 0 .55rem; }
+    .intro-banner { border-radius: .65rem; }
     .section-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; padding-bottom: 0; }
     .section-nav a { display: grid; min-height: 2.75rem; place-items: center; border: 1px solid #cbd0c3; border-radius: .5rem; font-weight: 600; }
-    @media (min-width: 44rem) { .intro-layout { grid-template-columns: 1.15fr 1fr; } .intro { margin-top: 0; } }
-    @media (max-width: 44rem) {
+    @media (min-width: 48rem) {
+      .hero-heading { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(1rem, 4vw, 3rem); }
+      .hero-heading h1 span { display: block; }
+    }
+    @media (max-width: 47.99rem) {
       body > nav { padding-block: .5rem; }
-      h1 { font-size: clamp(2.25rem, 8vw, 4rem); }
-      header .label { margin-top: 0; }
       .intro { font-size: 1rem; line-height: 1.5; }
-      .intro-banner { max-height: 8rem; width: auto; max-width: 100%; }
+      .intro-banner { max-width: 25rem; }
     }
     main { padding-block: clamp(1.25rem, 4vw, 2.5rem); }
     .featured { border: 1px solid #d8d9ce; border-radius: 1.1rem; overflow: hidden; background: #fffefa; }
@@ -68,12 +70,14 @@
   <nav class="wrap" aria-label="Portfolio"><a href="../#projects">← Angela’s full portfolio</a></nav>
   <header>
     <div class="wrap">
-      <p class="label">Angela Wan · <a href="https://youngarts.org/winners-directory/#/?year=2027&amp;discipline=design">2027 YoungArts Winner in Design</a></p>
-      <h1>Technical portfolio</h1>
-      <div class="intro-layout">
-        <p class="intro">I build interactive tools that help people learn, express themselves, and connect. I’m interested in how technology shapes what people notice, how they understand information, and how they make decisions. Through design, computational experiments, and scientific research, I explore how technology can support human understanding and judgment while recognizing its own limitations.</p>
+      <div class="hero-heading">
+        <div>
+          <p class="label">Angela Wan · <a href="https://youngarts.org/winners-directory/#/?year=2027&amp;discipline=design">2027 YoungArts Winner in Design</a></p>
+          <h1>Technical <span>portfolio</span></h1>
+        </div>
         <img class="intro-banner" src="../assets/images/banner1.jpg" width="1740" height="691" alt="Illustration of Angela playing guzheng, with artwork and creative technology projects. Artist, Designer, Creative Technologist, Builder.">
       </div>
+      <p class="intro">I build interactive tools that help people learn, express themselves, and connect. I’m interested in how technology shapes what people notice, how they understand information, and how they make decisions. Through design, computational experiments, and scientific research, I explore how technology can support human understanding and judgment while recognizing its own limitations.</p>
       <nav class="section-nav" aria-label="On this page">
         <a href="#memquest">Featured</a>
         <a href="#other-work">Projects</a>
